@@ -1,4 +1,4 @@
-# Hi, I'm Basma Bouhraoua 👋
+# Hi, I'm Basma  👋
 
 **5th-year AI & Software Engineering student** at **EHEIM** (École d'Ingénieurs et de Management), Oujda, Morocco 🇲🇦
 
@@ -46,7 +46,4 @@ Stock management system design: UML modelling and a MySQL/SQL Server database.
 | [snake_game](https://github.com/basmayara/snake_game) | Snake game | Unity, C# |
 | [asteroids-unity](https://github.com/basmayara/asteroids-unity) | Asteroids-style space shooter | Unity, C# |
 
-## 📊 GitHub stats
 
-![Basma's GitHub stats](https://github-readme-stats.vercel.app/api?username=basmayara&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basmayara&layout=compact&hide_border=true)
